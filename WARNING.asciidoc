@@ -1,0 +1,5 @@
+# WARNINGS
+
+You will be working with mains voltage at your own risk.
+
+Opening up your machine may result in your warranty being voided.
